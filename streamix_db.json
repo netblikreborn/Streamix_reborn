@@ -1,0 +1,916 @@
+{
+  "config": {
+    "hero_title": "Revivez vos séries et films des années 2000",
+    "hero_image_url": "",
+    "hero_subtitle": "",
+    "accent_color": "#ed1d51",
+    "app_name": "Streamix"
+  },
+  "categories": [
+    {
+      "id": "Q82OUoOWkH0SXbgwHnx5",
+      "ordre": 2,
+      "couleur": "#a855f7",
+      "icone": "tv",
+      "nom": "Séries"
+    },
+    {
+      "id": "XQ4IBwHrNnYVPu0HttGp",
+      "nom": "Adultes",
+      "icone": "diamond",
+      "ordre": 3,
+      "couleur": "#a855f7"
+    },
+    {
+      "id": "m7YzqGC9uspkmuu2Wx8v",
+      "couleur": "#a855f7",
+      "icone": "movie",
+      "nom": "Films",
+      "ordre": 1
+    }
+  ],
+  "subcategories": [
+    {
+      "id": "2EhvfvhI078bsmU0wu7V",
+      "ordre": 18,
+      "categorie_id": "XQ4IBwHrNnYVPu0HttGp",
+      "nom": "Rough"
+    },
+    {
+      "id": "2sNm86PLhr5XCLJnc3eY",
+      "nom": "Brunette",
+      "categorie_id": "XQ4IBwHrNnYVPu0HttGp",
+      "ordre": 9
+    },
+    {
+      "id": "DEVWGil66uvYnrIsk4vK",
+      "nom": "MILF",
+      "categorie_id": "XQ4IBwHrNnYVPu0HttGp",
+      "ordre": 6
+    },
+    {
+      "id": "EivOmK5wozb5JhfAr0gn",
+      "categorie_id": "XQ4IBwHrNnYVPu0HttGp",
+      "ordre": 5,
+      "nom": "Interracial"
+    },
+    {
+      "id": "FoXuOE1mch7PM5gqbSZb",
+      "categorie_id": "XQ4IBwHrNnYVPu0HttGp",
+      "nom": "Cuckold",
+      "ordre": 20
+    },
+    {
+      "id": "QUewwfsd9GhZ3CcFLws5",
+      "ordre": 3,
+      "categorie_id": "XQ4IBwHrNnYVPu0HttGp",
+      "nom": "Anal"
+    },
+    {
+      "id": "RDzjaXCfZT0MIkfqk8vc",
+      "ordre": 17,
+      "nom": "Russian",
+      "categorie_id": "XQ4IBwHrNnYVPu0HttGp"
+    },
+    {
+      "id": "RycDg3vhMBp9wQe44ey1",
+      "categorie_id": "XQ4IBwHrNnYVPu0HttGp",
+      "nom": "Compilation",
+      "ordre": 7
+    },
+    {
+      "id": "T9MtebYFC0XUsm1LTXSO",
+      "nom": "Asian",
+      "ordre": 16,
+      "categorie_id": "XQ4IBwHrNnYVPu0HttGp"
+    },
+    {
+      "id": "TeChfEZ9SkJ56Azu2GCP",
+      "categorie_id": "XQ4IBwHrNnYVPu0HttGp",
+      "ordre": 11,
+      "nom": "Big Tits"
+    },
+    {
+      "id": "UgVKwGID9uvGg3vMQ7PR",
+      "nom": "Fetish",
+      "ordre": 13,
+      "categorie_id": "XQ4IBwHrNnYVPu0HttGp"
+    },
+    {
+      "id": "XiRqOZuIpNo3pUeipIzC",
+      "ordre": 10,
+      "nom": "POV",
+      "categorie_id": "XQ4IBwHrNnYVPu0HttGp"
+    },
+    {
+      "id": "ZE5jSJiBxqISqX8JEOt9",
+      "categorie_id": "XQ4IBwHrNnYVPu0HttGp",
+      "nom": "Gangbang",
+      "ordre": 12
+    },
+    {
+      "id": "ZIo5s3M33i5UnufVISso",
+      "ordre": 19,
+      "nom": "Big Ass",
+      "categorie_id": "XQ4IBwHrNnYVPu0HttGp"
+    },
+    {
+      "id": "gq7vijPeKZcP5f9Xu2u8",
+      "ordre": 8,
+      "nom": "Threesome",
+      "categorie_id": "XQ4IBwHrNnYVPu0HttGp"
+    },
+    {
+      "id": "h12Ber9BpmYXFpBB2Ut6",
+      "categorie_id": "XQ4IBwHrNnYVPu0HttGp",
+      "ordre": 14,
+      "nom": "Lesbian"
+    },
+    {
+      "id": "qypUJ6KhOkK0QNrs1KaI",
+      "nom": "Blonde",
+      "ordre": 15,
+      "categorie_id": "XQ4IBwHrNnYVPu0HttGp"
+    },
+    {
+      "id": "uDeBLKrCiJi0fZ7ScuAd",
+      "categorie_id": "XQ4IBwHrNnYVPu0HttGp",
+      "nom": "Bigdick",
+      "ordre": 4
+    }
+  ],
+  "videos": [
+    {
+      "id": "3SkbNEddCD9m7SfWu6ex",
+      "is_series": false,
+      "titre": "Asian",
+      "url": "https://xc.adultiptv.net/live/123456/123456/21.m3u8",
+      "categorie_id": "XQ4IBwHrNnYVPu0HttGp",
+      "description": "",
+      "show_on_home": false,
+      "sous_categorie_id": "T9MtebYFC0XUsm1LTXSO",
+      "is_trending": false,
+      "thumbnail_url": "",
+      "type": "direct",
+      "createdAt": 1795702115259
+    },
+    {
+      "id": "4RxzNDkTKZqkGPSTz3Wa",
+      "is_trending": false,
+      "sous_categorie_id": "",
+      "categorie_id": "m7YzqGC9uspkmuu2Wx8v",
+      "description": "Après de très mauvaises vacances passées chez ses odieux oncle et tante et son affreux cousin, Harry rejoint, non sans mal, l'École des Sorciers où, avec ses amis Ron et Hermione et l'aide ponctuelle de nouveaux venus, il parvient à élucider le mystère de la Chambre des secrets, malgré les pièges tendus par ses ennemis et sans le concours de Lockhart, un nouveau professeur fanfaron et lâche, chargé pourtant de vaincre les Forces du Mal.",
+      "titre": "Harry Potter et la Chambre des secrets",
+      "is_series": false,
+      "url": "https://vidzy.org/embed-edj42m2v8klj.html?autoplay=1",
+      "show_on_home": true,
+      "type": "direct",
+      "createdAt": 1795767538103,
+      "thumbnail_url": "https://image.tmdb.org/t/p/w400/sdEOH0992YZ0QSxgXNIGLq1ToUi.jpg"
+    },
+    {
+      "id": "7NMN3ugPk03NtNoaTyBj",
+      "thumbnail_url": "",
+      "titre": "Anal",
+      "is_series": false,
+      "type": "direct",
+      "show_on_home": false,
+      "url": "https://xc.adultiptv.net/live/123456/123456/4.m3u8",
+      "createdAt": 1795701759186,
+      "description": "",
+      "is_trending": false,
+      "sous_categorie_id": "QUewwfsd9GhZ3CcFLws5",
+      "categorie_id": "XQ4IBwHrNnYVPu0HttGp"
+    },
+    {
+      "id": "CyZDgA2oKhBXwWkSFr6Q",
+      "createdAt": 1795702195539,
+      "thumbnail_url": "",
+      "show_on_home": false,
+      "type": "direct",
+      "is_series": false,
+      "description": "",
+      "is_trending": false,
+      "categorie_id": "XQ4IBwHrNnYVPu0HttGp",
+      "url": "https://xc.adultiptv.net/live/123456/123456/3.m3u8",
+      "titre": "Cuckold",
+      "sous_categorie_id": "FoXuOE1mch7PM5gqbSZb"
+    },
+    {
+      "id": "FLt7zhOyqsEkhqQvmpaO",
+      "show_on_home": true,
+      "is_trending": false,
+      "createdAt": 1795612567480,
+      "thumbnail_url": "https://images.justwatch.com/poster/304526311/s718/season-4.jpg",
+      "url": "",
+      "description": "Chuck Bartowski est un geek, il est vendeur informatique dans un grand magasin. Un jour, il va se retrouver avec tous les secrets des Etats-Unis implantés dans sa tête. Grâce à ses connaissances, il va être recruté par l'Agence de Sécurité Nationale des Etats-Unis pour travailler en tant qu'espion",
+      "sous_categorie_id": "",
+      "titre": "Chuck",
+      "is_series": true,
+      "categorie_id": "Q82OUoOWkH0SXbgwHnx5",
+      "type": "series"
+    },
+    {
+      "id": "FxkjHlZFhLa2KoFrhywp",
+      "sous_categorie_id": "DEVWGil66uvYnrIsk4vK",
+      "is_series": false,
+      "show_on_home": false,
+      "type": "direct",
+      "url": "https://xc.adultiptv.net/live/123456/123456/9.m3u8",
+      "titre": "MILF",
+      "is_trending": false,
+      "createdAt": 1795701884330,
+      "categorie_id": "XQ4IBwHrNnYVPu0HttGp",
+      "description": "",
+      "thumbnail_url": ""
+    },
+    {
+      "id": "KJ8GROt1LEz952dzVCQR",
+      "categorie_id": "XQ4IBwHrNnYVPu0HttGp",
+      "sous_categorie_id": "2EhvfvhI078bsmU0wu7V",
+      "is_trending": false,
+      "description": "",
+      "is_series": false,
+      "titre": "Rough",
+      "url": "https://xc.adultiptv.net/live/123456/123456/23.m3u8",
+      "show_on_home": false,
+      "type": "direct",
+      "createdAt": 1795702153355,
+      "thumbnail_url": ""
+    },
+    {
+      "id": "LLZ3RvODEbEoHXq49eqe",
+      "categorie_id": "XQ4IBwHrNnYVPu0HttGp",
+      "sous_categorie_id": "EivOmK5wozb5JhfAr0gn",
+      "description": "",
+      "createdAt": 1795701864866,
+      "is_trending": false,
+      "thumbnail_url": "",
+      "type": "direct",
+      "url": "https://xc.adultiptv.net/live/123456/123456/8.m3u8",
+      "is_series": false,
+      "titre": "Interracial",
+      "show_on_home": false
+    },
+    {
+      "id": "MDFzGPPcXQjZlDoxGB09",
+      "sous_categorie_id": "qypUJ6KhOkK0QNrs1KaI",
+      "createdAt": 1795702096347,
+      "thumbnail_url": "",
+      "show_on_home": false,
+      "titre": "Blonde",
+      "type": "direct",
+      "is_series": false,
+      "categorie_id": "XQ4IBwHrNnYVPu0HttGp",
+      "url": "https://xc.adultiptv.net/live/123456/123456/20.m3u8",
+      "description": "",
+      "is_trending": false
+    },
+    {
+      "id": "NGQAC21OIL9FHyFMDuaC",
+      "type": "direct",
+      "description": "",
+      "is_trending": false,
+      "is_series": false,
+      "thumbnail_url": "",
+      "categorie_id": "XQ4IBwHrNnYVPu0HttGp",
+      "sous_categorie_id": "ZE5jSJiBxqISqX8JEOt9",
+      "createdAt": 1795702029570,
+      "show_on_home": false,
+      "titre": "Gangbang",
+      "url": "https://xc.adultiptv.net/live/123456/123456/17.m3u8"
+    },
+    {
+      "id": "NIAsO9F9s9wNNbTTzk8r",
+      "sous_categorie_id": "TeChfEZ9SkJ56Azu2GCP",
+      "createdAt": 1795702005034,
+      "description": "",
+      "is_trending": false,
+      "show_on_home": false,
+      "is_series": false,
+      "url": "https://xc.adultiptv.net/live/123456/123456/16.m3u8",
+      "categorie_id": "XQ4IBwHrNnYVPu0HttGp",
+      "thumbnail_url": "",
+      "type": "direct",
+      "titre": "Big Tits"
+    },
+    {
+      "id": "NWSS8u6athGsNnM0aApX",
+      "url": "https://xc.adultiptv.net/live/123456/123456/15.m3u8",
+      "description": "",
+      "sous_categorie_id": "XiRqOZuIpNo3pUeipIzC",
+      "titre": "POV",
+      "createdAt": 1795701982114,
+      "show_on_home": false,
+      "is_trending": false,
+      "thumbnail_url": "",
+      "categorie_id": "XQ4IBwHrNnYVPu0HttGp",
+      "type": "direct",
+      "is_series": false
+    },
+    {
+      "id": "NuKk698t2sIYyXsCZfDJ",
+      "thumbnail_url": "https://image.tmdb.org/t/p/w400/wuMc08IPKEatf9rnMNXvIDxqP4W.jpg",
+      "show_on_home": true,
+      "description": "Orphelin, le jeune Harry Potter peut enfin quitter ses tyranniques oncle et tante Dursley lorsqu'un curieux messager lui révèle qu'il est un sorcier. À 11 ans, Harry va enfin pouvoir intégrer la légendaire école de sorcellerie de Poudlard, y trouver une famille digne de ce nom et des amis, développer ses dons, et préparer son glorieux avenir.",
+      "is_series": false,
+      "is_trending": false,
+      "type": "direct",
+      "categorie_id": "m7YzqGC9uspkmuu2Wx8v",
+      "sous_categorie_id": "",
+      "createdAt": 1795767482366,
+      "url": "https://vidzy.org/embed-eu4orspji2v9.html?autoplay=1",
+      "titre": "Harry Potter à l'école des sorciers"
+    },
+    {
+      "id": "PEDwv9umCUqezlbNzcrK",
+      "categorie_id": "XQ4IBwHrNnYVPu0HttGp",
+      "is_series": false,
+      "thumbnail_url": "",
+      "is_trending": false,
+      "type": "direct",
+      "description": "",
+      "createdAt": 1795702077363,
+      "sous_categorie_id": "h12Ber9BpmYXFpBB2Ut6",
+      "titre": "Lesbian",
+      "show_on_home": false,
+      "url": "https://xc.adultiptv.net/live/123456/123456/19.m3u8"
+    },
+    {
+      "id": "PlpCfklhwBDrL9gc3as3",
+      "sous_categorie_id": "RDzjaXCfZT0MIkfqk8vc",
+      "createdAt": 1795702132627,
+      "show_on_home": false,
+      "thumbnail_url": "",
+      "titre": "Russian",
+      "type": "direct",
+      "is_series": false,
+      "categorie_id": "XQ4IBwHrNnYVPu0HttGp",
+      "url": "https://xc.adultiptv.net/live/123456/123456/22.m3u8",
+      "description": "",
+      "is_trending": false
+    },
+    {
+      "id": "RMaNrjJtFqV2gpr93LJy",
+      "createdAt": 1795766705571,
+      "type": "iframe",
+      "titre": "Le Seigneur des anneaux : La Communauté de l'anneau",
+      "categorie_id": "m7YzqGC9uspkmuu2Wx8v",
+      "show_on_home": true,
+      "is_trending": false,
+      "is_series": false,
+      "url": "https://vidzy.org/embed-wrughoi5ccph.html?autoplay=1",
+      "sous_categorie_id": "",
+      "description": "Le jeune hobbit Frodon Sacquet hérite d'un anneau. Il s'agit de l'Anneau Unique, instrument de pouvoir absolu qui permettrait à Sauron, de régner sur la Terre du Milieu et de réduire en esclavage ses peuples… À moins que Frodon et ses fidèles compagnons ne parviennent à emporter l'Anneau jusqu'en Mordor, lieu où il a été forgé, et à le détruire pour toujours…",
+      "thumbnail_url": "https://image.tmdb.org/t/p/w400/5OPg6M0yHr21Ovs1fni2H1xpKuF.jpg"
+    },
+    {
+      "id": "Ti1DXTegCZmr5mjWl0YK",
+      "sous_categorie_id": "2sNm86PLhr5XCLJnc3eY",
+      "createdAt": 1795701959290,
+      "show_on_home": false,
+      "thumbnail_url": "",
+      "titre": "Brunette",
+      "type": "direct",
+      "is_series": false,
+      "categorie_id": "XQ4IBwHrNnYVPu0HttGp",
+      "url": "https://xc.adultiptv.net/live/123456/123456/14.m3u8",
+      "description": "",
+      "is_trending": false
+    },
+    {
+      "id": "WPaSd1WwLDqF4adhN9W8",
+      "titre": "Harry Potter et l'Ordre du Phénix",
+      "show_on_home": true,
+      "url": "https://vidzy.org/embed-7hsli21w6uhw.html?autoplay=1",
+      "is_series": false,
+      "is_trending": false,
+      "description": "Alors qu’il entame sa cinquième année d’étude à Poudlard, Harry Potter découvre qu’une bonne partie de la communauté des sorciers feint d’ignorer sa récente confrontation avec Lord Voldemort, et préfèrent nier cette aveuglante évidence : le Seigneur des Ténèbres est bel et bien vivant. De plus, la communauté magique lit les mensonges de Rita Skeeter dans la Gazette du Sorcier sous contrôle du Ministère de la Magie. Craignant que le puissant Albus Dumbledore ne mente à propos du retour de Voldemort dans le but de saper son autorité et de lui ravir son poste, le Ministre de la Magie Cornélius Fudge nomme un nouveau Professeur de Défense contre les Forces du Mal, qu’il charge de surveiller le vieux doyen et ses étudiants. Mais celle‐ci, Dolores Ombrage, se révèle incapable de préparer les collégiens à affronter les nouvelles menaces qui planent sur Poudlard…",
+      "type": "direct",
+      "thumbnail_url": "https://image.tmdb.org/t/p/w400/5aOyriWkPec0zUDxmHFP9qMmBaj.jpg",
+      "sous_categorie_id": "",
+      "categorie_id": "m7YzqGC9uspkmuu2Wx8v",
+      "createdAt": 1795767688287
+    },
+    {
+      "id": "Yidpo7AXK7MoeKZcHto9",
+      "sous_categorie_id": "",
+      "createdAt": 1795767834433,
+      "description": "Le combat entre les puissances du bien et du mal de l’univers des sorciers se transforme en guerre sans merci. L’école Poudlard est désormais sous la coupe du professeur Rogue et des force des ténèbres. Les enjeux sont devenus considérables et personne n’est plus en sécurité alors que se rapproche l’ultime épreuve de force avec Voldemort…",
+      "is_trending": false,
+      "show_on_home": true,
+      "is_series": false,
+      "categorie_id": "m7YzqGC9uspkmuu2Wx8v",
+      "url": "https://vidzy.org/embed-egnppzauaiv5.html?autoplay=1",
+      "type": "direct",
+      "thumbnail_url": "https://image.tmdb.org/t/p/w400/c54HpQmuwXjHq2C9wmoACjxoom3.jpg",
+      "titre": "Harry Potter et les Reliques de la mort - 2ème partie"
+    },
+    {
+      "id": "ZZcEN6XoF4mjXhrGCUiy",
+      "show_on_home": false,
+      "is_trending": false,
+      "type": "direct",
+      "description": "",
+      "titre": "Compilation",
+      "sous_categorie_id": "RycDg3vhMBp9wQe44ey1",
+      "is_series": false,
+      "thumbnail_url": "",
+      "url": "https://xc.adultiptv.net/live/123456/123456/10.m3u8",
+      "categorie_id": "XQ4IBwHrNnYVPu0HttGp",
+      "createdAt": 1795701909778
+    },
+    {
+      "id": "aDUncum8LDvOq7Y3NfKm",
+      "is_trending": false,
+      "description": "La quatrième année à l’école de Poudlard est marquée par le « Tournoi des trois sorciers ». Les participants sont choisis par la fameuse « Coupe de feu » qui est à l’origine d’un scandale. Elle sélectionne Harry Potter alors qu’il n’a pas l’âge légal requis ! Accusé de tricherie et mis à mal par une série d’épreuves physiques de plus en plus difficiles, ce dernier sera enfin confronté à Celui dont on ne doit pas prononcer le nom, Lord V.",
+      "sous_categorie_id": "",
+      "categorie_id": "m7YzqGC9uspkmuu2Wx8v",
+      "createdAt": 1795767636231,
+      "show_on_home": true,
+      "url": "https://vidzy.org/embed-w4ru3ezhxpjk.html?autoplay=1",
+      "type": "direct",
+      "is_series": false,
+      "thumbnail_url": "https://image.tmdb.org/t/p/w400/fECBtHlr0RB3foNHDiCBXeg9Bv9.jpg",
+      "titre": "Harry Potter et la Coupe de feu"
+    },
+    {
+      "id": "erq59IjpqAXL81N41I1r",
+      "show_on_home": false,
+      "is_trending": false,
+      "description": "",
+      "titre": "Threesome",
+      "url": "https://xc.adultiptv.net/live/123456/123456/13.m3u8",
+      "is_series": false,
+      "thumbnail_url": "",
+      "sous_categorie_id": "gq7vijPeKZcP5f9Xu2u8",
+      "type": "direct",
+      "categorie_id": "XQ4IBwHrNnYVPu0HttGp",
+      "createdAt": 1795701939586
+    },
+    {
+      "id": "jg78vr4dVyELQ67cAnA3",
+      "categorie_id": "m7YzqGC9uspkmuu2Wx8v",
+      "is_series": false,
+      "thumbnail_url": "https://image.tmdb.org/t/p/w400/z7uo9zmQdQwU5ZJHFpv2Upl30i1.jpg",
+      "is_trending": false,
+      "type": "direct",
+      "createdAt": 1795767735968,
+      "description": "Voldemort a renforcé son emprise sur le monde des sorciers aussi bien que sur celui des Moldus, et Poudlard n’est plus un endroit sûr. Harry est d’ailleurs persuadé que le danger rôde à l’intérieur même de l’école mais Dumbledore est plus soucieux de le préparer pour la bataille finale qu’il sent approcher à grands pas. Ensemble, ils tentent de trouver le talon d’Achille de Voldemort et, à cette fin, Dumbledore fait appel au Professeur Horace Slughorn, qui détient des informations cruciales.",
+      "sous_categorie_id": "",
+      "show_on_home": true,
+      "titre": "Harry Potter et le Prince de sang-mêlé",
+      "url": "https://vidzy.org/embed-9cswa1ltcj4j.html?autoplay=1"
+    },
+    {
+      "id": "jwfBoILfJ53BakKlGpFi",
+      "show_on_home": true,
+      "url": "https://vidzy.org/embed-v06l3lvd0yjt.html?autoplay=1",
+      "is_trending": false,
+      "createdAt": 1795767784439,
+      "thumbnail_url": "https://image.tmdb.org/t/p/w400/iGoXIpQb7Pot00EEdwpwPajheZ5.jpg",
+      "type": "direct",
+      "description": "Le pouvoir de Voldemort s'étend dangereusement. Le Seigneur des Ténèbres contrôle désormais le Ministère de la Magie et impose sa domination sur Poudlard, semant la peur et la terreur dans le monde des sorciers. Harry, Ron et Hermione, devenus des fugitifs traqués, s'engagent dans une quête périlleuse pour achever l'œuvre de Dumbledore : retrouver et détruire les Horcruxes, ces fragments d'âme qui rendent Voldemort immortel. Mais isolés, sans protection et confrontés à des dangers constants, les trois amis voient leurs liens mis à rude épreuve. Entre secrets révélés, trahisons et sacrifices, leur mission semble presque impossible, alors que l'ombre du mal menace de tout engloutir. Pourtant, ils savent que leur combat est la seule lueur d'espoir face à l'obscurité croissante.",
+      "titre": "Harry Potter et les Reliques de la mort - 1ère partie",
+      "categorie_id": "m7YzqGC9uspkmuu2Wx8v",
+      "sous_categorie_id": "",
+      "is_series": false
+    },
+    {
+      "id": "me95kq5Vx0kCecXKuhTj",
+      "show_on_home": false,
+      "sous_categorie_id": "ZIo5s3M33i5UnufVISso",
+      "thumbnail_url": "",
+      "createdAt": 1795702171403,
+      "titre": "Big Ass",
+      "type": "direct",
+      "url": "https://xc.adultiptv.net/live/123456/123456/24.m3u8",
+      "is_series": false,
+      "is_trending": false,
+      "description": "",
+      "categorie_id": "XQ4IBwHrNnYVPu0HttGp"
+    },
+    {
+      "id": "ni8rSFWG1qvvOrMZmitN",
+      "description": "Sirius Black, un dangereux sorcier criminel, s’échappe de la sombre prison d’Azkaban avec un seul et unique but : retrouver Harry Potter, en troisième année à l’école de Poudlard. Selon la légende, Black aurait jadis livré les parents du jeune sorcier à leur assassin, Lord Voldemort, et serait maintenant déterminé à tuer Harry…",
+      "type": "direct",
+      "show_on_home": true,
+      "is_trending": false,
+      "createdAt": 1795767587094,
+      "thumbnail_url": "https://image.tmdb.org/t/p/w400/aWxwnYoe8p2d2fcxOqtvAtJ72Rw.jpg",
+      "sous_categorie_id": "",
+      "titre": "Harry Potter et le Prisonnier d'Azkaban",
+      "url": "https://vidzy.org/embed-qrpnevc9x4d2.html?autoplay=1",
+      "is_series": false,
+      "categorie_id": "m7YzqGC9uspkmuu2Wx8v"
+    },
+    {
+      "id": "ox154eTyacNW917c6nHK",
+      "url": "https://xc.adultiptv.net/live/123456/123456/7.m3u8",
+      "is_trending": false,
+      "type": "direct",
+      "description": "",
+      "categorie_id": "XQ4IBwHrNnYVPu0HttGp",
+      "is_series": false,
+      "sous_categorie_id": "uDeBLKrCiJi0fZ7ScuAd",
+      "show_on_home": false,
+      "titre": "BigDick",
+      "createdAt": 1795701839042,
+      "thumbnail_url": ""
+    },
+    {
+      "id": "sgAIcbVB1X7SH70U5Og7",
+      "categorie_id": "m7YzqGC9uspkmuu2Wx8v",
+      "is_series": false,
+      "type": "direct",
+      "titre": "Le Seigneur des anneaux : Le Retour du roi",
+      "createdAt": 1795767326382,
+      "thumbnail_url": "https://image.tmdb.org/t/p/w400/aqiFUqswXVM58Tamux1ilnNvVRs.jpg",
+      "url": "https://vidzy.org/embed-xgl8zw0mme52.html?autoplay=1",
+      "description": "La bataille pour la Terre du Milieu a commencé. Frodon et Sam, guidés par Gollum, poursuivent leur mission à travers les terres du Mordor pour détruire l'Anneau Unique. Tandis que le pouvoir de Sauron grandit, Aragorn, l'héritier du trône du Gondor, rassemble l'armée des Hommes contre les forces du Mal, afin de laisser une chance au porteur de l'Anneau d'accomplir sa quête…",
+      "sous_categorie_id": "",
+      "is_trending": false,
+      "show_on_home": true
+    },
+    {
+      "id": "y2aLGVps8V9uYLnmyFwD",
+      "sous_categorie_id": "",
+      "createdAt": 1795767244942,
+      "description": "La Communauté est dissoute, mais la quête pour détruire l'Anneau Unique se poursuit. Accompagné par son fidèle Sam et guidé par l'étrange Gollum, Frodon cherche un moyen d'entrer en Mordor. Alors que l'armée de Saroumane se met en marche, les autres compagnons de la Communauté se préparent à la bataille. La Guerre de l'Anneau a commencé !",
+      "is_trending": false,
+      "show_on_home": true,
+      "is_series": false,
+      "url": "https://vidzy.org/embed-7juqjfbfyz2i.html?autoplay=1",
+      "categorie_id": "m7YzqGC9uspkmuu2Wx8v",
+      "thumbnail_url": "https://image.tmdb.org/t/p/w400/qVHBqQYLDRs7ESjP9q6o9iPHLWj.jpg",
+      "type": "iframe",
+      "titre": "Le Seigneur des anneaux : Les Deux Tours"
+    },
+    {
+      "id": "y8NkJauzUfogjZMUaTCV",
+      "description": "",
+      "titre": "Fetish",
+      "is_trending": false,
+      "url": "https://xc.adultiptv.net/live/123456/123456/18.m3u8",
+      "sous_categorie_id": "UgVKwGID9uvGg3vMQ7PR",
+      "createdAt": 1795702051003,
+      "type": "direct",
+      "categorie_id": "XQ4IBwHrNnYVPu0HttGp",
+      "show_on_home": false,
+      "thumbnail_url": "",
+      "is_series": false
+    }
+  ],
+  "episodes": [
+    {
+      "id": "1AbUxsIxGoWVrDZAUBSH",
+      "url": "https://streamtape.com/v/xMq62Qxg0ocoDZ/Chuck.S02E20.FRENCH.DVDRip.XviD.Notag.avi.mp4",
+      "saison": 2,
+      "series_id": "FLt7zhOyqsEkhqQvmpaO",
+      "thumbnail_url": "",
+      "titre": "Permis de tuer",
+      "episode": 20,
+      "type": "direct"
+    },
+    {
+      "id": "5rWqPqYzIHYO7E1oAN8b",
+      "titre": "Opération Séduction",
+      "saison": 2,
+      "series_id": "FLt7zhOyqsEkhqQvmpaO",
+      "url": "https://streamtape.com/v/q9kaAJO2RRtzGVR/Chuck.S02E02.FRENCH.DVDRip.XviD.Notag.avi.mp4",
+      "type": "direct",
+      "episode": 2,
+      "thumbnail_url": ""
+    },
+    {
+      "id": "6hgx8B6uKnEJ9NmzSMpb",
+      "titre": "Les Mots pour le dire",
+      "thumbnail_url": "",
+      "episode": 8,
+      "saison": 2,
+      "url": "https://streamtape.com/v/ZDPX33Zyo2CqGyb/Chuck.S02E08.FRENCH.DVDRip.XviD.Notag.avi.mp4",
+      "type": "direct",
+      "series_id": "FLt7zhOyqsEkhqQvmpaO"
+    },
+    {
+      "id": "7MBGShyk25oEccQ6sWbJ",
+      "saison": 2,
+      "url": "https://streamtape.com/v/1Lo24LA2OKsePLQ/Chuck.S02E03.FRENCH.DVDRip.XviD.Notag.avi.mp4",
+      "titre": "Code d'honneur",
+      "series_id": "FLt7zhOyqsEkhqQvmpaO",
+      "episode": 3,
+      "thumbnail_url": "",
+      "type": "direct"
+    },
+    {
+      "id": "7RgW0WpPpbmQQNhRaCUD",
+      "saison": 1,
+      "url": "https://streamtape.com/v/qr2ZR86mY9czQOM/Chuck.S01E06.FRENCH.DVDRip.XviD.Notag.avi.mp4",
+      "titre": "Un ver de trop",
+      "series_id": "FLt7zhOyqsEkhqQvmpaO",
+      "episode": 6,
+      "thumbnail_url": "",
+      "type": "direct"
+    },
+    {
+      "id": "7uBhEiaUwBuM8J0yKfMy",
+      "type": "direct",
+      "titre": "Le Compte à rebours",
+      "thumbnail_url": "",
+      "url": "https://streamtape.com/v/KWGplJmmWYH0YAO/Chuck.S02E10.FRENCH.DVDRip.XviD.Notag.avi.mp4",
+      "saison": 2,
+      "episode": 10,
+      "series_id": "FLt7zhOyqsEkhqQvmpaO"
+    },
+    {
+      "id": "8fy4xoY1ANgj1gce2p1p",
+      "type": "direct",
+      "thumbnail_url": "",
+      "saison": 1,
+      "series_id": "FLt7zhOyqsEkhqQvmpaO",
+      "titre": "Retour aux sources",
+      "url": "https://streamtape.com/v/xbRRJ4VO2BCkeLW/Chuck.S01E07.FRENCH.DVDRip.XviD.Notag.avi.mp4",
+      "episode": 7
+    },
+    {
+      "id": "AFiRZGXHX9xbPO4wIFBJ",
+      "titre": "Le Seigneur des alliances",
+      "series_id": "FLt7zhOyqsEkhqQvmpaO",
+      "thumbnail_url": "",
+      "episode": 22,
+      "saison": 2,
+      "type": "direct",
+      "url": "https://streamtape.com/v/xbe2G1q4vzCkYLw/Chuck.S02E22.FRENCH.DVDRip.XviD.Notag.avi"
+    },
+    {
+      "id": "B91IKr6m5c8vq09q1ZAX",
+      "url": "https://streamtape.com/v/qa1oa8mOoJszvbQ/Chuck.S02E05.FRENCH.DVDRip.XviD.Notag.avi.mp4",
+      "titre": "Le Projet",
+      "thumbnail_url": "",
+      "saison": 2,
+      "episode": 5,
+      "series_id": "FLt7zhOyqsEkhqQvmpaO",
+      "type": "direct"
+    },
+    {
+      "id": "C4Wx1xLMZD7dK2JbDTOY",
+      "url": "https://streamtape.com/v/1JRBQ7j6Vpue4mA/Chuck.S01E04.FRENCH.DVDRip.XviD.Notag.avi.mp4",
+      "series_id": "FLt7zhOyqsEkhqQvmpaO",
+      "saison": 1,
+      "type": "direct",
+      "thumbnail_url": "",
+      "titre": "Brillante mission",
+      "episode": 4
+    },
+    {
+      "id": "CK8x58rvprABgLM3bijN",
+      "episode": 2,
+      "url": "https://streamtape.com/v/9pe2RmwYKPTa0Qp/Chuck.S01E02.FRENCH.DVDRip.XviD.Notag.avi.mp4",
+      "titre": "Hélico presto",
+      "saison": 1,
+      "series_id": "FLt7zhOyqsEkhqQvmpaO",
+      "thumbnail_url": "",
+      "type": "direct"
+    },
+    {
+      "id": "Clb2vTdpTX6FI7udtLdb",
+      "url": "https://streamtape.com/v/V6RqW69718TPXG/Chuck.S02E06.FRENCH.DVDRip.XviD.Notag.avi.mp4",
+      "saison": 2,
+      "episode": 6,
+      "titre": "Chuck et son ex",
+      "type": "direct",
+      "series_id": "FLt7zhOyqsEkhqQvmpaO",
+      "thumbnail_url": ""
+    },
+    {
+      "id": "DYq6zkJtofCy7eE8YxcC",
+      "saison": 2,
+      "titre": "Rock'n'Roll Attitude",
+      "series_id": "FLt7zhOyqsEkhqQvmpaO",
+      "type": "direct",
+      "thumbnail_url": "",
+      "episode": 12,
+      "url": "https://streamtape.com/v/A4e286AR0PcXkoo/Chuck.S02E12.FRENCH.DVDRip.XviD.Notag.avi.mp4"
+    },
+    {
+      "id": "GocxS1R4Lh8SYZxXQKhb",
+      "url": "https://streamtape.com/v/Bz4xPDGzWZtVLr/Chuck.S01E13.FiNAL.FRENCH.DVDRip.XviD.Notag.avi.mp4",
+      "type": "direct",
+      "saison": 1,
+      "thumbnail_url": "",
+      "series_id": "FLt7zhOyqsEkhqQvmpaO",
+      "episode": 13,
+      "titre": "Bijoux de famille"
+    },
+    {
+      "id": "JhdMNFlRoiB3V6hBtpX2",
+      "saison": 1,
+      "url": "https://streamtape.com/v/4ydBoG9VjjIKoMO/Chuck.S01E08.FRENCH.DVDRip.XviD.Notag.avi.mp4",
+      "titre": "Tout, vous saurez tout",
+      "thumbnail_url": "",
+      "series_id": "FLt7zhOyqsEkhqQvmpaO",
+      "episode": 8,
+      "type": "direct"
+    },
+    {
+      "id": "JnA00p8VIavvCxJFzJyQ",
+      "type": "direct",
+      "episode": 13,
+      "thumbnail_url": "",
+      "url": "https://streamtape.com/v/8J2pX7d2xpHoAM1/Chuck.S02E13.FRENCH.DVDRip.XviD.Notag.avi",
+      "titre": "M. et Mme Carmichaë",
+      "series_id": "FLt7zhOyqsEkhqQvmpaO",
+      "saison": 2
+    },
+    {
+      "id": "KVr4aIITlnbqzVmiCqzw",
+      "thumbnail_url": "",
+      "series_id": "FLt7zhOyqsEkhqQvmpaO",
+      "saison": 1,
+      "type": "direct",
+      "url": "https://streamtape.com/v/rraw740yWqubbGW/Chuck.S01E05.FRENCH.DVDRip.XviD.Notag.avi.mp4",
+      "titre": "Double Vie",
+      "episode": 5
+    },
+    {
+      "id": "Kn4yLL7suiCAlH2od5U4",
+      "thumbnail_url": "",
+      "url": "https://streamtape.com/v/bVBDG1RXV4sPzmy/Chuck.S01E03.FRENCH.DVDRip.XviD.Notag.avi.mp4",
+      "type": "direct",
+      "series_id": "FLt7zhOyqsEkhqQvmpaO",
+      "episode": 3,
+      "saison": 1,
+      "titre": "Tango, tango"
+    },
+    {
+      "id": "OiqQeqxjTLzxoWwkwQcY",
+      "titre": "Le Cobaye",
+      "thumbnail_url": "",
+      "type": "direct",
+      "episode": 15,
+      "saison": 2,
+      "series_id": "FLt7zhOyqsEkhqQvmpaO",
+      "url": "https://streamtape.com/v/xvJX3YAjKxikLy7/Chuck.S02E15.FRENCH.DVDRip.XviD.Notag.avi.mp4"
+    },
+    {
+      "id": "QF6AOEFrJUMFh8IuFkP5",
+      "type": "direct",
+      "thumbnail_url": "",
+      "saison": 2,
+      "series_id": "FLt7zhOyqsEkhqQvmpaO",
+      "titre": "Les Meilleurs Amis",
+      "episode": 14,
+      "url": "https://streamtape.com/v/ayJoKrvmQbuxLYj/Chuck.S02E14.FRENCH.DVDRip.XviD.Notag.avi.mp4"
+    },
+    {
+      "id": "T93hXRLZOtMSZRukhZQx",
+      "series_id": "FLt7zhOyqsEkhqQvmpaO",
+      "episode": 21,
+      "url": "https://streamtape.com/v/kbWg4LaAxecO7Bb/Chuck.S02E21.FRENCH.DVDRip.XviD.Notag.avi",
+      "titre": "Les Uns contre les autres",
+      "type": "direct",
+      "thumbnail_url": "",
+      "saison": 2
+    },
+    {
+      "id": "TtasUy0H60n3lFJZJcYM",
+      "thumbnail_url": "",
+      "saison": 1,
+      "series_id": "FLt7zhOyqsEkhqQvmpaO",
+      "episode": 1,
+      "type": "direct",
+      "url": "https://streamtape.com/v/BXkvMkAd0lUyDXY/Chuck.S01E01.FRENCH.DVDRip.XviD.Notag.avi.mp4",
+      "titre": "Espion malgré lui"
+    },
+    {
+      "id": "XOrUcQHkFvqP0mvytsjG",
+      "url": "https://streamtape.com/v/Yq0L29J4ObSvbmJ/Chuck.S02E04.FRENCH.DVDRip.XviD.Notag.avi.mp4",
+      "thumbnail_url": "",
+      "episode": 4,
+      "saison": 2,
+      "series_id": "FLt7zhOyqsEkhqQvmpaO",
+      "titre": "Les Ennemis de mes ennemis",
+      "type": "direct"
+    },
+    {
+      "id": "YZnUOCUfJk4zk4MhkfRw",
+      "saison": 2,
+      "type": "direct",
+      "titre": "Le Réveillon de l'angoisse",
+      "url": "https://streamtape.com/v/Mob6xqvKx6hmK90/Chuck.S02E11.FRENCH.DVDRip.XviD.Notag.avi.mp4",
+      "thumbnail_url": "",
+      "series_id": "FLt7zhOyqsEkhqQvmpaO",
+      "episode": 11
+    },
+    {
+      "id": "bkWTK5qn7QnqPOmG1Ojy",
+      "series_id": "FLt7zhOyqsEkhqQvmpaO",
+      "saison": 2,
+      "titre": "Le Job de ses rêves",
+      "thumbnail_url": "",
+      "episode": 19,
+      "url": "https://streamtape.com/v/41KXpbvdZYIKjxy/Chuck.S02E19.FRENCH.DVDRip.XviD.Notag.avi.mp4",
+      "type": "direct"
+    },
+    {
+      "id": "c7xBdaXyyelal9NykRr5",
+      "episode": 11,
+      "saison": 1,
+      "thumbnail_url": "",
+      "url": "https://streamtape.com/v/4wdqajwe0zFK43w/Chuck.S01E11.FRENCH.DVDRip.XviD.Notag.avi.mp4",
+      "series_id": "FLt7zhOyqsEkhqQvmpaO",
+      "titre": "Charité et Faux Billets",
+      "type": "direct"
+    },
+    {
+      "id": "f4Dm2tC3xIXEkJuktRYs",
+      "titre": "L'Arme fatale",
+      "series_id": "FLt7zhOyqsEkhqQvmpaO",
+      "episode": 16,
+      "saison": 2,
+      "type": "direct",
+      "url": "https://streamtape.com/v/adzJrvWV2kHxVb9/Chuck.S02E16.FRENCH.DVDRip.XviD.Notag.avi.mp4",
+      "thumbnail_url": ""
+    },
+    {
+      "id": "fMKBiQHgDbD54iWuVJsx",
+      "type": "direct",
+      "series_id": "FLt7zhOyqsEkhqQvmpaO",
+      "titre": "Pris en sandwich",
+      "url": "https://streamtape.com/v/P34RyBylpYs0PQP/Chuck.S01E09.FRENCH.DVDRip.XviD.Notag.avi.mp4",
+      "episode": 9,
+      "saison": 1,
+      "thumbnail_url": ""
+    },
+    {
+      "id": "l5zdiY6hp1U5VAo4n6PG",
+      "saison": 2,
+      "type": "direct",
+      "titre": "Le Sensei",
+      "episode": 9,
+      "series_id": "FLt7zhOyqsEkhqQvmpaO",
+      "url": "https://streamtape.com/v/l2JokqA8bpI74VX/Chuck.S02E09.FRENCH.DVDRip.XviD.Notag.avi.mp4",
+      "thumbnail_url": ""
+    },
+    {
+      "id": "l9H3lhX5RvZPnjReqtEm",
+      "thumbnail_url": "",
+      "titre": "La Bête noire",
+      "url": "https://streamtape.com/v/PJGX3KyB42Fg4Z/Chuck.S01E10.FRENCH.DVDRip.XviD.Notag.avi.mp4",
+      "type": "direct",
+      "episode": 10,
+      "saison": 1,
+      "series_id": "FLt7zhOyqsEkhqQvmpaO"
+    },
+    {
+      "id": "m3YyHZROmsGxnrxPH28a",
+      "episode": 7,
+      "series_id": "FLt7zhOyqsEkhqQvmpaO",
+      "type": "direct",
+      "titre": "L'Illusionniste",
+      "url": "https://streamtape.com/v/DaQ4BGXO6RfkeDA/Chuck.S02E07.FRENCH.DVDRip.XviD.Notag.avi.mp4",
+      "saison": 2,
+      "thumbnail_url": ""
+    },
+    {
+      "id": "q50uAABKqP8yfKkN0Mnt",
+      "thumbnail_url": "",
+      "saison": 2,
+      "titre": "Espion d'un jour...",
+      "type": "direct",
+      "series_id": "FLt7zhOyqsEkhqQvmpaO",
+      "url": "https://streamtape.com/v/e0963AB21KU9do/Chuck.S02E01.FRENCH.DVDRip.XviD.Notag.avi.mp4",
+      "episode": 1
+    },
+    {
+      "id": "r5XSkBG5X9MUWaGhf12u",
+      "episode": 17,
+      "type": "direct",
+      "titre": "Le Predator",
+      "saison": 2,
+      "url": "https://streamtape.com/v/D0jRP7Gvbks6mY/Chuck.S02E17.FRENCH.DVDRip.XviD.Notag.avi",
+      "series_id": "FLt7zhOyqsEkhqQvmpaO",
+      "thumbnail_url": ""
+    },
+    {
+      "id": "wIBGtz7mcBGbxUR47BUV",
+      "saison": 2,
+      "titre": "Le Cœur brisé",
+      "episode": 18,
+      "thumbnail_url": "",
+      "type": "direct",
+      "url": "https://streamtape.com/v/dO2OXpp688UkWdB/Chuck.S02E18.FRENCH.DVDRip.XviD.Notag.avi.mp4",
+      "series_id": "FLt7zhOyqsEkhqQvmpaO"
+    },
+    {
+      "id": "ywBaT6zuapqcAhucWb8R",
+      "url": "https://streamtape.com/v/4wdqajwe0zFK43w/Chuck.S01E11.FRENCH.DVDRip.XviD.Notag.avi.mp4",
+      "saison": 1,
+      "type": "direct",
+      "episode": 12,
+      "thumbnail_url": "",
+      "titre": "Mariage à la russe",
+      "series_id": "FLt7zhOyqsEkhqQvmpaO"
+    }
+  ]
+}
