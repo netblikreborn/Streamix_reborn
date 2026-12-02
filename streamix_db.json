@@ -19,7 +19,8 @@
       "nom": "Adultes",
       "icone": "diamond",
       "ordre": 3,
-      "couleur": "#a855f7"
+      "couleur": "#a855f7",
+      "is_adult": true
     },
     {
       "id": "m7YzqGC9uspkmuu2Wx8v",
